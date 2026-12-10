@@ -3,46 +3,28 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@testing-library/jest-dom": "^5.11.4",
-    "@testing-library/react": "^11.1.0",
-    "@testing-library/user-event": "^12.1.10",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
-    "react-icons": "^4.2.0",
-    "react-modal": "^3.14.3",
-    "react-router-dom": "^5.2.0",
-    "react-scripts": "4.0.3",
+    "react-icons": "^4.12.0",
+    "react-modal": "^3.16.3",
+    "react-router-dom": "^5.3.4",
     "slate": "^0.63.0",
-    "slate-react": "^0.65.2",
-    "socket.io-client": "^4.1.2",
-    "web-vitals": "^1.0.1"
+    "slate-react": "^0.65.3",
+    "socket.io-client": "^4.8.4",
+    "web-vitals": "^1.1.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build && yarn copy-static-files",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
-    "copy-static-files": "copyfiles _redirects build/"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "devDependencies": {
-    "copyfiles": "^2.4.1"
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  },
+  "type": "module",
+  "overrides": {
+    "immer": "^9.0.21",
+    "ws": "^8.23.0"
   }
 }
